@@ -1,0 +1,54 @@
+{
+  "calibration": {
+    "intercept": 0,
+    "slope": 1.5262438190586656,
+    "model_sha256": "aa6ee0005bdd4d44edb6e1589c1e77992e21facfa229d003adf51752bd8566ad",
+    "image_size": 1280,
+    "confidence": 0.4,
+    "fit_trees": 111,
+    "domain": "CitDet Bingo2017 paired views"
+  },
+  "held_out_blocks": [
+    2,
+    5,
+    7
+  ],
+  "held_out_metrics": {
+    "baseline": {
+      "n": 75,
+      "predicted": 1387,
+      "reference": 2207,
+      "signed_error": -820,
+      "mean_absolute_error": 13.573333333333334,
+      "mean_signed_error": -10.933333333333334,
+      "weighted_absolute_percentage_error": 46.12596284549162
+    },
+    "adapted": {
+      "n": 75,
+      "predicted": 1794,
+      "reference": 2207,
+      "signed_error": -413,
+      "mean_absolute_error": 13.826666666666666,
+      "mean_signed_error": -5.506666666666667,
+      "weighted_absolute_percentage_error": 46.98685999093792
+    },
+    "calibrated": {
+      "n": 75,
+      "predicted": 2738,
+      "reference": 2207,
+      "signed_error": 531,
+      "mean_absolute_error": 14.946666666666667,
+      "mean_signed_error": 7.08,
+      "weighted_absolute_percentage_error": 50.79293158133213
+    },
+    "development_median": {
+      "n": 75,
+      "predicted": 2100,
+      "reference": 2207,
+      "signed_error": -107,
+      "mean_absolute_error": 19.266666666666666,
+      "mean_signed_error": -1.4266666666666667,
+      "weighted_absolute_percentage_error": 65.47349342999547
+    }
+  }
+}

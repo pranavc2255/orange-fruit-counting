@@ -1,0 +1,5 @@
+{
+  "host": "YOUR_UBUNTU_USER@gpu-host.example",
+  "port": 22,
+  "root": "projects/fruit-counting"
+}
